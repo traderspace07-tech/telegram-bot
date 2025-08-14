@@ -1,5 +1,24 @@
 {
   "dependencies": {
+    "dotenv": "^17.2.1",
     "node-telegram-bot-api": "^0.66.0"
-  }
+  },
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/traderspace07-tech/telegram-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/traderspace07-tech/telegram-bot/issues"
+  },
+  "homepage": "https://github.com/traderspace07-tech/telegram-bot#readme",
+  "description": ""
 }
